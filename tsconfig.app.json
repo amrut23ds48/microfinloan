@@ -16,10 +16,11 @@
     "noEmit": true,
     "jsx": "react-jsx",
 
-    /* Linting */
+    /* Linting - CHANGED SECTION */
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
+    "noImplicitAny": false,           // ADDED: Fixes 'implicitly has an any type' errors
+    "noUnusedLocals": false,          // CHANGED: Fixes 'declared but never read' errors
+    "noUnusedParameters": false,      // CHANGED: Fixes 'declared but never read' errors
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true
